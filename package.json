@@ -1,0 +1,13 @@
+{
+  "name": "multi-ai-prompt-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Compare one prompt across OpenAI, Anthropic, and Google AI",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

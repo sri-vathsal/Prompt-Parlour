@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f4f0">
+    <title>Prompt Parlour — Compare AI responses</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <a class="wordmark" href="/" aria-label="Prompt Parlour home">
+          <span class="mark" aria-hidden="true">P</span>
+          <span>prompt parlour</span>
+        </a>
+        <span class="private-note"><span class="status-dot"></span> Private by default</span>
+      </header>
+
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow">ONE PROMPT. TWO PERSPECTIVES.</p>
+        <h1 id="page-title">Same question,<br><em>different minds.</em></h1>
+        <p class="lede">Put leading AI models side by side. Find the answer that feels right to you.</p>
+      </section>
+
+      <section class="composer panel" aria-label="Prompt composer">
+        <label class="field-label" for="prompt">Your prompt</label>
+        <textarea id="prompt" maxlength="20000" placeholder="Ask anything. Compare everything." rows="5"></textarea>
+        <div class="composer-footer">
+          <span id="char-count" class="char-count">0 / 20,000</span>
+          <button id="compare-button" class="compare-button" type="button" disabled>
+            <span>Compare responses</span><span aria-hidden="true">↗</span>
+          </button>
+        </div>
+      </section>
+
+      <p class="privacy-notice"><span aria-hidden="true">ⓘ</span> Submitting sends your prompt to the selected third-party AI providers. Prompts and responses are not saved by this app.</p>
+
+      <section class="provider-picker" aria-label="Choose providers">
+        <div class="picker-heading">
+          <span class="field-label">Compare with</span>
+          <span id="provider-summary" class="picker-hint">Checking available providers…</span>
+        </div>
+        <div id="provider-list" class="provider-list"></div>
+      </section>
+
+      <section class="results-section" aria-labelledby="results-title">
+        <div class="results-heading">
+          <h2 id="results-title">The responses</h2>
+          <span id="run-status" class="run-status" aria-live="polite">Ready when you are</span>
+        </div>
+        <div id="results" class="results-grid" aria-live="polite">
+          <div class="empty-state">
+            <span class="empty-icon" aria-hidden="true">✳</span>
+            <p>Your answers will meet you here.</p>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <span>Made for curious minds.</span>
+        <span>Your API keys stay on this server.</span>
+      </footer>
+    </main>
+    <script src="/app.js" defer></script>
+  </body>
+</html>
